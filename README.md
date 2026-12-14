@@ -16,3 +16,4 @@
 * 群晖 Drive 基于公开接口
 * Google Drive 基于公开接口
 * RustDesk 基于开源代码
+* 米家鸿蒙版 暂时没有开源计划
